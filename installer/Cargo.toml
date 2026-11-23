@@ -1,0 +1,18 @@
+[package]
+name = "er-installer"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0"
+description = "Установщик мод-меню Elden Ring: один exe, DLL внутри."
+
+[[bin]]
+name = "ER-ModMenu-Setup"
+path = "src/main.rs"
+
+[dependencies]
+eframe.workspace = true
+er-style.workspace = true
+er-backup.workspace = true
+rfd = "0.17"
+winreg = "0.56"
+windows = { workspace = true, features = ["Win32_Storage_FileSystem"] }

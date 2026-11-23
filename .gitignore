@@ -1,0 +1,10 @@
+/target
+/dist
+/vendor
+er_menu.json
+er_menu.log
+
+# Built releases and caches
+/ER-ModMenu-v0.1.0
+__pycache__/
+*.py[cod]

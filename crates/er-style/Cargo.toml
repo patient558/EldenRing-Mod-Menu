@@ -1,0 +1,8 @@
+[package]
+name = "er-style"
+version = "0.1.0"
+edition = "2021"
+description = "Общее оформление меню и установщика: тема, шрифты, иконки, виджеты."
+
+[dependencies]
+eframe.workspace = true

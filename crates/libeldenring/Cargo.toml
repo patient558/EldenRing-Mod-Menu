@@ -1,0 +1,18 @@
+[package]
+name = "libeldenring"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0"
+description = "Copy of libeldenring from veeenu/eldenring-practice-tool (AGPL-3.0), without the hudhook dependency."
+
+[dependencies]
+macro-param.workspace = true
+log = "0.4.16"
+widestring = "0.5.1"
+serde = "1.0.136"
+serde_json = "1.0.79"
+parking_lot.workspace = true
+once_cell.workspace = true
+windows = { workspace = true, features = ["Win32_Storage_FileSystem"] }
+practice-tool-memedit.workspace = true
+tracing = "0.1.37"

@@ -1,0 +1,611 @@
+[
+ {
+  "en": "Fia",
+  "ru": "Фия",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4120,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Roundtable Hold",
+  "loc_ru": "Крепость Круглого стола"
+ },
+ {
+  "en": "Gideon Ofnir",
+  "ru": "Гидеон Офнир",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 3960,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Roundtable Hold",
+  "loc_ru": "Крепость Круглого стола"
+ },
+ {
+  "en": "Brother Corhyn",
+  "ru": "Брат Корин",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4200,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Roundtable Hold",
+  "loc_ru": "Крепость Круглого стола"
+ },
+ {
+  "en": "Dung Eater",
+  "ru": "Поедатель Отбросов",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4240,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Roundtable Hold",
+  "loc_ru": "Крепость Круглого стола"
+ },
+ {
+  "en": "Diallos",
+  "ru": "Диаллос",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 3440,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Roundtable Hold",
+  "loc_ru": "Крепость Круглого стола"
+ },
+ {
+  "en": "Nepheli Loux",
+  "ru": "Воительница Нефели Лукс",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4220,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Stormveil Castle",
+  "loc_ru": "Замок Грозовой Завесы"
+ },
+ {
+  "en": "D, Hunter of the Dead",
+  "ru": "Ди, охотник на мёртвых",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4040,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Roundtable Hold",
+  "loc_ru": "Крепость Круглого стола"
+ },
+ {
+  "en": "Knight Bernahl",
+  "ru": "Рыцарь Бернал",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 3880,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Warmaster's Shack, Limgrave",
+  "loc_ru": "Хижина мастера войны, Лимгрейв"
+ },
+ {
+  "en": "Master Hewg",
+  "ru": "Мастер Хьюг",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 3220,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Roundtable Hold",
+  "loc_ru": "Крепость Круглого стола"
+ },
+ {
+  "en": "Roderika",
+  "ru": "Родерика",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 3700,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Stormhill Shack, Limgrave",
+  "loc_ru": "Хижина на Грозовом холме, Лимгрейв"
+ },
+ {
+  "en": "Enia",
+  "ru": "Эния",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 3480,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Roundtable Hold",
+  "loc_ru": "Крепость Круглого стола"
+ },
+ {
+  "en": "Kalé",
+  "ru": "Кале",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 4700,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Church of Elleh, Limgrave",
+  "loc_ru": "Церковь Элле, Лимгрейв"
+ },
+ {
+  "en": "White Mask Varré",
+  "ru": "Белоликий Варрэ",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 3180,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "The First Step, Limgrave",
+  "loc_ru": "Первый шаг, Лимгрейв"
+ },
+ {
+  "en": "Ranni the Witch",
+  "ru": "Ренни Колдунья",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 3740,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Church of Elleh, Limgrave",
+  "loc_ru": "Церковь Элле, Лимгрейв"
+ },
+ {
+  "en": "Gatekeeper Gostoc",
+  "ru": "Привратник Госток",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 3260,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Stormveil Castle gate",
+  "loc_ru": "Ворота замка Грозовой Завесы"
+ },
+ {
+  "en": "Sorcerer Rogier",
+  "ru": "Чародей Рожер",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 3900,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Stormveil Castle",
+  "loc_ru": "Замок Грозовой Завесы"
+ },
+ {
+  "en": "Patches",
+  "ru": "Лоскутик",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 3680,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Murkwater Cave, Limgrave",
+  "loc_ru": "Пещера Мутной воды, Лимгрейв"
+ },
+ {
+  "en": "Kenneth Haight",
+  "ru": "Кеннет Хейт",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 3580,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Mistwood Outskirts, Limgrave",
+  "loc_ru": "Окраина Туманного леса, Лимгрейв"
+ },
+ {
+  "en": "Iron Fist Alexander",
+  "ru": "Железный Кулак Александр",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 3660,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Saintsbridge, Limgrave",
+  "loc_ru": "Святой мост, Лимгрейв"
+ },
+ {
+  "en": "Edgar",
+  "ru": "Эдгар",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 3400,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Castle Morne, Weeping Peninsula",
+  "loc_ru": "Замок Морн, Плачущий полуостров"
+ },
+ {
+  "en": "Sorceress Sellen",
+  "ru": "Чародейка Селлена",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 3460,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Waypoint Ruins, Limgrave",
+  "loc_ru": "Руины на перепутье, Лимгрейв"
+ },
+ {
+  "en": "Miriel, Pastor of Vows",
+  "ru": "Мириэль, пастырь клятв",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 3720,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Church of Vows, Liurnia",
+  "loc_ru": "Церковь Обетов, Лиурния"
+ },
+ {
+  "en": "Iji",
+  "ru": "Иджи",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 3760,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Road to the Manor, Liurnia",
+  "loc_ru": "Дорога к поместью, Лиурния"
+ },
+ {
+  "en": "Seluvis",
+  "ru": "Селувис",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 3560,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Ranni's Rise, Liurnia",
+  "loc_ru": "Башня Ренни, Лиурния"
+ },
+ {
+  "en": "Blaidd",
+  "ru": "Блейд",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 3600,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Mistwood, Limgrave",
+  "loc_ru": "Туманный лес, Лимгрейв"
+ },
+ {
+  "en": "Albus",
+  "ru": "Альбус",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 3540,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Village of the Albinaurics, Liurnia",
+  "loc_ru": "Деревня альбинауров, Лиурния"
+ },
+ {
+  "en": "Latenna",
+  "ru": "Латенна",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 4100,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Slumbering Wolf's Shack, Liurnia",
+  "loc_ru": "Хижина спящего волка, Лиурния"
+ },
+ {
+  "en": "Blackguard Big Boggart",
+  "ru": "Негодяй Большой Боггарт",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 4140,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Boilprawn Shack, Liurnia",
+  "loc_ru": "Хижина варёных креветок, Лиурния"
+ },
+ {
+  "en": "Boc the Seamster",
+  "ru": "Портной Бок",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 3940,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Coastal Cave, Limgrave",
+  "loc_ru": "Прибрежная пещера, Лимгрейв"
+ },
+ {
+  "en": "Thops",
+  "ru": "Топс",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 3800,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Church of Irith, Liurnia",
+  "loc_ru": "Церковь Ирит, Лиурния"
+ },
+ {
+  "en": "Jar-Bairn",
+  "ru": "Дитя кувшина",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 3820,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Jarburg, Liurnia",
+  "loc_ru": "Кувшинбург, Лиурния"
+ },
+ {
+  "en": "Rya",
+  "ru": "Рия",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 3420,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Boilprawn Shack, Liurnia",
+  "loc_ru": "Хижина варёных креветок, Лиурния"
+ },
+ {
+  "en": "Gowry",
+  "ru": "Гаури",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 4160,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Gowry's Shack, Caelid",
+  "loc_ru": "Хижина Гаури, Кэлид"
+ },
+ {
+  "en": "Millicent",
+  "ru": "Миллисента",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4180,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Aeonia Swamp, Caelid",
+  "loc_ru": "Болото Эонии, Кэлид"
+ },
+ {
+  "en": "Gurranq, Beast Clergyman",
+  "ru": "Гурранк, жрец-зверь",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 3640,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Bestial Sanctum, Caelid",
+  "loc_ru": "Звериное святилище, Кэлид"
+ },
+ {
+  "en": "Jerren",
+  "ru": "Джеррен",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 3360,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Redmane Castle, Caelid",
+  "loc_ru": "Замок Красногривых, Кэлид"
+ },
+ {
+  "en": "Tanith",
+  "ru": "Танит",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 3100,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Volcano Manor",
+  "loc_ru": "Вулканово поместье"
+ },
+ {
+  "en": "Yura, Hunter of Bloody Fingers",
+  "ru": "Юра, охотник на Окровавленных пальцев",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 3620,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Murkwater Coast, Limgrave",
+  "loc_ru": "Берег Мутной воды, Лимгрейв"
+ },
+ {
+  "en": "D's twin brother",
+  "ru": "Брат-близнец Ди",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 4060,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Siofra Aqueduct",
+  "loc_ru": "Акведук Сиофры"
+ },
+ {
+  "en": "Jellyfish spirit",
+  "ru": "Дух медузы",
+  "ru_from_game": false,
+  "kind": "block",
+  "flag": 3840,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Stargazers' Ruins, Mountaintops",
+  "loc_ru": "Руины звездочётов, Вершины великанов"
+ },
+ {
+  "en": "Needle Knight Leda",
+  "ru": "Игольщица Леда",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4440,
+  "vanish": [
+   2048452710
+  ],
+  "dlc": true,
+  "loc_en": "Mohgwyn Palace",
+  "loc_ru": "Дворец Могвинов"
+ },
+ {
+  "en": "Sir Ansbach",
+  "ru": "Господин Ансбах",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4400,
+  "vanish": [
+   2045422701
+  ],
+  "dlc": true,
+  "loc_en": "Gravesite Plain",
+  "loc_ru": "Равнина погостов"
+ },
+ {
+  "en": "Redmane Freyja",
+  "ru": "Рыцарь Рыжей Гривы Фрейя",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4420,
+  "vanish": [
+   2046422720
+  ],
+  "dlc": true,
+  "loc_en": "Gravesite Plain",
+  "loc_ru": "Равнина погостов"
+ },
+ {
+  "en": "Hornsent",
+  "ru": "Роговест",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4360,
+  "vanish": [
+   2046422702,
+   2048452702
+  ],
+  "dlc": true,
+  "loc_en": "Gravesite Plain",
+  "loc_ru": "Равнина погостов"
+ },
+ {
+  "en": "Moore",
+  "ru": "Мур",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4380,
+  "vanish": [
+   2045422711
+  ],
+  "dlc": true,
+  "loc_en": "Gravesite Plain",
+  "loc_ru": "Равнина погостов"
+ },
+ {
+  "en": "Thiollier",
+  "ru": "Тиолье",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4460,
+  "vanish": [
+   2048432706
+  ],
+  "dlc": true,
+  "loc_en": "Gravesite Plain",
+  "loc_ru": "Равнина погостов"
+ },
+ {
+  "en": "Drake Warrior Igon",
+  "ru": "Рыцарь-дракон Игон",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4260,
+  "vanish": [],
+  "dlc": true,
+  "loc_en": "Gravesite Plain",
+  "loc_ru": "Равнина погостов"
+ },
+ {
+  "en": "Hornsent Grandam",
+  "ru": "Старуха-роговест",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4480,
+  "vanish": [],
+  "dlc": true,
+  "loc_en": "Belurat, Tower Settlement",
+  "loc_ru": "Белурат, поселение у башни"
+ },
+ {
+  "en": "Fire Knight Queelign",
+  "ru": "Огненный рыцарь Квилайн",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4340,
+  "vanish": [],
+  "dlc": true,
+  "loc_en": "Shadow Keep",
+  "loc_ru": "Пристанище Теней"
+ },
+ {
+  "en": "Dryleaf Dane",
+  "ru": "Дейн Сухой Лист",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4560,
+  "vanish": [
+   2049442700
+  ],
+  "dlc": true,
+  "loc_en": "Moorth Ruins, Scadu Altus",
+  "loc_ru": "Руины Мурт, Высокогорье Скаду"
+ },
+ {
+  "en": "Count Ymir, Mother of Fingers",
+  "ru": "Граф Имир, матерь Пальцев",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4500,
+  "vanish": [],
+  "dlc": true,
+  "loc_en": "Cathedral of Manus Metyr",
+  "loc_ru": "Собор Манус Метир"
+ },
+ {
+  "en": "Swordhand of Night Jolán",
+  "ru": "Ночная мечница Йолана",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4320,
+  "vanish": [],
+  "dlc": true,
+  "loc_en": "Cathedral of Manus Metyr",
+  "loc_ru": "Собор Манус Метир"
+ },
+ {
+  "en": "Dragon Communion Priestess",
+  "ru": "Жрица драконьего причастия",
+  "ru_from_game": true,
+  "kind": "block",
+  "flag": 4300,
+  "vanish": [],
+  "dlc": true,
+  "loc_en": "Grand Altar of Dragon Communion",
+  "loc_ru": "Великий алтарь драконьего причастия"
+ },
+ {
+  "en": "Ensha of the Royal Remains",
+  "ru": "Энша из королевских останков",
+  "ru_from_game": true,
+  "kind": "defeat",
+  "flag": 11109656,
+  "vanish": [],
+  "dlc": false,
+  "loc_en": "Roundtable Hold",
+  "loc_ru": "Крепость Круглого стола"
+ }
+]
